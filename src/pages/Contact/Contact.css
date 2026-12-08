@@ -278,3 +278,13 @@
 }
 
 [data-theme="dark"] .github-icon { color: #f0f0f0; }
+
+/* Center aligned contact page heading */
+.contact-page > div:first-child {
+  text-align: center;
+}
+
+.contact-page > div:first-child h1,
+.contact-page > div:first-child .page-lead {
+  margin-inline: auto;
+}

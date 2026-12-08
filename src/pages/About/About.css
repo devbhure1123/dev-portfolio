@@ -88,3 +88,12 @@
     radial-gradient(ellipse at 50% 85%, #c4b5fd55 0%, transparent 45%);
   filter: blur(45px);
 }
+
+/* Center aligned about page heading */
+.about-page > div:first-child {
+  text-align: center;
+}
+
+.about-page > div:first-child h1 {
+  margin-inline: auto;
+}

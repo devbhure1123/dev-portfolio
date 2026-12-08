@@ -1267,3 +1267,13 @@ MIT License, Copyright (c) ilkhoeri (ilkhoeri) */
     animation: none;
   }
 }
+
+/* Center aligned projects page heading */
+.projects-page > div:first-child {
+  text-align: center;
+}
+
+.projects-page > div:first-child h1,
+.projects-page > div:first-child .page-lead {
+  margin-inline: auto;
+}
