@@ -753,3 +753,10 @@ h2 span {
     z-index: 200;
   }
 }
+
+/* Hide Header Brand on Mobile */
+@media (max-width: 760px) {
+  .site-header > .brand {
+    display: none;
+  }
+}
