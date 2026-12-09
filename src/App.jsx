@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react'
-import { BrowserRouter, Routes, Route, useLocation } from 'react-router-dom'
+import { BrowserRouter, Routes, Route, useLocation, useNavigationType } from 'react-router-dom'
 import Navbar from './components/layout/Navbar'
 import Footer from './components/layout/Footer'
 import CustomCursor from './components/animations/CustomCursor'
@@ -16,16 +16,13 @@ import Contact from './pages/Contact/Contact'
 
 function ScrollToTop() {
   const { pathname } = useLocation()
+  const navigationType = useNavigationType()
 
   useEffect(() => {
-    window.history.scrollRestoration = 'manual'
-
-    requestAnimationFrame(() => {
-      window.scrollTo(0, 0)
-      document.documentElement.scrollTop = 0
-      document.body.scrollTop = 0
-    })
-  }, [pathname])
+    if (navigationType === 'PUSH' || navigationType === 'REPLACE') {
+      window.scrollTo({ top: 0, left: 0, behavior: 'instant' })
+    }
+  }, [pathname, navigationType])
 
   return null
 }
