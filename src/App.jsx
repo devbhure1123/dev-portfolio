@@ -52,6 +52,7 @@ export default function App() {
 
   return (
     <BrowserRouter>
+      <ScrollToTop />
       <CustomCursor />
       <Navbar theme={theme} toggleTheme={toggleTheme} />
       <main>

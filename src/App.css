@@ -742,3 +742,14 @@ h2 span {
     background: rgba(25, 23, 36, 0.78);
   }
 }
+
+/* Desktop Sticky Navbar */
+@media (min-width: 761px) {
+  .navbar {
+    position: fixed;
+    top: 14px;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 200;
+  }
+}
