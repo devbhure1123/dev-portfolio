@@ -705,3 +705,40 @@ h2 span {
     display: none !important;
   }
 }
+
+/* Fixed transparent mobile navbar */
+@media (max-width: 760px) {
+  .site-header {
+    position: static;
+  }
+
+  .navbar {
+    position: fixed;
+    top: 8px;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 200;
+    background: transparent;
+    box-shadow: none;
+  }
+
+  [data-theme="dark"] .navbar {
+    background: transparent;
+    box-shadow: none;
+  }
+}
+
+/* Mobile Navbar Soft Glass Effect */
+@media (max-width: 760px) {
+  .navbar {
+    background: color-mix(in srgb, var(--bg) 78%, transparent);
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+    border: 1px solid var(--line);
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.06);
+  }
+
+  [data-theme="dark"] .navbar {
+    background: rgba(25, 23, 36, 0.78);
+  }
+}
