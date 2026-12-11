@@ -4,6 +4,7 @@ import { motion } from 'framer-motion'
 import { ArrowUpRight, Layers, Monitor, Palette, Sparkles, Code2, X, ChevronLeft, ChevronRight, Download } from 'lucide-react'
 import Reveal from '../../components/animations/Reveal'
 import ProjectBentoGrid from '../../components/projects/ProjectBentoGrid'
+import FullStackBento from '../../components/projects/FullStackBento'
 import './Projects.css'
 
 const projectVisuals = [
@@ -81,6 +82,7 @@ export default function Projects() {
       </Reveal>
 
       <ProjectBentoGrid />
+      <FullStackBento />
 
       <section className="mockup-showcase-section">
         <Reveal>
